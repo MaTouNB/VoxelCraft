@@ -1,0 +1,26 @@
+# Swift Package Manager
+/.build/
+/.swiftpm/
+Package.resolved
+
+# 构建产物
+*.app/
+DerivedData/
+xcuserdata/
+
+# macOS
+.DS_Store
+# Security & build hygiene
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+dist/
+out/
+__pycache__/
+*.mp4
+*.mov
+*.db
+*.sqlite
+*.sqlite3
